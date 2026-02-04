@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<title>سالگرہ مبارک ابو جان</title>
+
+<style>
+body{
+    margin:0;
+    font-family:'Segoe UI', sans-serif;
+    background: linear-gradient(120deg,#0f2027,#203a43,#2c5364);
+    color:#fff;
+    text-align:center;
+    padding:40px;
+}
+
+.album{
+    max-width:800px;
+    margin:auto;
+    background:rgba(255,255,255,0.08);
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.4);
+    animation:fadeIn 2s;
+}
+
+h1{
+    color:#ffd369;
+    font-size:36px;
+}
+
+p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+.slider{
+    margin-top:25px;
+}
+
+.slider img{
+    width:100%;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.5);
+}
+
+.code{
+    background:#111;
+    color:#00ffd5;
+    padding:18px;
+    border-radius:15px;
+    margin-top:30px;
+    font-family:monospace;
+    font-size:15px;
+}
+
+.dua{
+    margin-top:25px;
+    font-size:18px;
+    color:#ffd369;
+}
+
+footer{
+    margin-top:25px;
+    font-size:14px;
+    opacity:0.85;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(30px);}
+    to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio id="bgMusic" loop>
+    <source src="music.mp4" type="audio/mp4">
+    Your browser does not support the audio element.
+</audio>
+
+<!-- Play Button (hidden initially) -->
+<button id="playBtn" style="display:none; font-size:16px; padding:10px 20px; margin-top:20px; border-radius:10px; cursor:pointer;">
+    Play Music
+</button>
+
+<script>
+    // Show the play button
+    const btn = document.getElementById("playBtn");
+    btn.style.display = "inline-block";
+    btn.onclick = () => {
+        document.getElementById("bgMusic").play();
+        btn.style.display = "none"; // Hide button after playing
+    };
+</script>
+
+
+
+
+<div class="album">
+    <h1>🎂 سالگرہ مبارک ابو جان❤️</h1>
+
+    <p>
+        ابو، یہ چھوٹا سا ڈیجیٹل تحفہ  
+        میرے دل کی گہرائیوں سے آپ کے لیے ہے۔  
+        آپ کی محنت، دعائیں اور محبت  
+        میری زندگی کی سب سے بڑی طاقت ہیں۔
+    </p>
+
+    <!-- Slideshow -->
+    <div class="slider">
+        <img id="slide" src="pic 1.jpeg">
+    </div>
+
+   <div class="message" style="
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffd369;
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 30px;
+    font-size: 18px;
+    line-height: 1.7;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    ">
+    ابو جان، آپ کی محبت، حوصلہ اور دعاؤں نے  
+    میری ہر کامیابی ممکن بنائی۔<br><br>
+    آپ میری زندگی کے سب سے بڑے ہیرو ہیں،  
+    اور میں ہمیشہ آپ کی خدمت کرنے کی کوشش کروں گی۔ ❤️
+</div>
+
+
+    <!-- Dua -->
+    <div class="dua">
+        یا اللہ!  
+        میرے ابو کو صحت، لمبی عمر اور سکون عطا فرما  
+        اور مجھے ان کی خدمت کرنے والا بنادے۔  
+        آمین 🤲
+    </div>
+
+    <footer>
+    آپ کی بیٹی رِدا کی طرف سے محبت کے ساتھ ❤️
+</footer>
+
+</div>
+
+<script>
+let images = ["pic 1.jpeg","pic 2.jpeg","pic 3.jpeg","pic 4.jpeg","pic 5.jpeg","pic 6.jpeg","pic 7.jpeg","pic 8.jpg","pic 9.jpg","pic 10.jpg","pic 11.jpg","pic 12.jpg","pic 13.jpg",,"pic 14.jpg","pic 15.jpg","pic 16.jpg"];
+let i = 0;
+setInterval(() => {
+    i = (i + 1) % images.length;
+    document.getElementById("slide").src = images[i];
+}, 3000);
+</script>
+
+</body>
+</html>
